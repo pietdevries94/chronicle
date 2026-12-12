@@ -1,0 +1,13 @@
+{
+  "name": "chronicle-local",
+  "owner": {
+    "name": "Piet de Vries"
+  },
+  "plugins": [
+    {
+      "name": "oxlint-lsp",
+      "source": "./oxlint-lsp",
+      "description": "Local oxlint LSP for chronicle"
+    }
+  ]
+}
